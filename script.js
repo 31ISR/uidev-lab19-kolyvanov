@@ -61,9 +61,9 @@ async function renderTracks() {
     const container = document.getElementById("tracksContainer")
     const statsContainer = document.getElementById("statsContainer")
 
-    const totalMs = tracks.reduce((sum, track) => sum + track.duration_ms, 0)
-    const minutes = Math.floor(totalMs / 60000)
-    const seconds = Math.floor((totalMs % 60000) / 1000)
+    const total = tracks.reduce((sum, track) => sum + track.duration_ms, 0)
+    const minutes = Math.floor(total / 60000)
+    const seconds = Math.floor((total % 60000) / 1000)
     
     
     statsContainer.innerHTML = `
